@@ -1,2 +1,3 @@
 cd.. - volta uma pasta
 cd/ - vai para o diretório raiz
+dir - lista os arquivos da pasta
