@@ -1,0 +1,2 @@
+cd.. - volta uma pasta
+cd/ - vai para o diretório raiz
